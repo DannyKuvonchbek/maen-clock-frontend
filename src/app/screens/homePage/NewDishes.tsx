@@ -1,14 +1,12 @@
 import React from "react";
 import { Box, Container, Stack } from "@mui/material";
-import {
-  AspectRatio,
-  Card,
-  CardOverflow,
-  CssVarsProvider,
-  Typography,
-} from "@mui/joy";
-import Divider from "../../components/divider";
+import AspectRatio from "@mui/joy/AspectRatio";
+import Card from "@mui/joy/Card";
+import CardOverflow from "@mui/joy/CardOverflow";
+import Typography from "@mui/joy/Typography";
+import { CssVarsProvider } from "@mui/joy/styles";
 import VisibilityIcon from "@mui/icons-material/Visibility";
+import Divider from "../../components/divider";
 
 const newDishes = [
   { productName: "Cutlet", imagePath: "/img/cutlet.webp" },
@@ -18,6 +16,8 @@ const newDishes = [
 ];
 
 export default function NewDishes() {
+  console.log("newDishes:", newDishes);
+
   return (
     <div className={"new-products-frame"}>
       <Container>
@@ -30,7 +30,7 @@ export default function NewDishes() {
                   return (
                     <Card key={index} variant="outlined" className={"card"}>
                       <CardOverflow>
-                        <div className="product-sale"> Normal size </div>
+                        <div className="product-sale">Normal size</div>
                         <AspectRatio ratio="1">
                           <img src={ele.imagePath} alt="" />
                         </AspectRatio>
@@ -39,7 +39,17 @@ export default function NewDishes() {
                       <CardOverflow variant="soft" className="product-detail">
                         <Stack className="info">
                           <Stack flexDirection={"row"}>
-                            <Typography className={"title"}>
+                            <Typography
+                              className={"title"}
+                              sx={{
+                                display: "block",
+                                overflow: "hidden",
+                                textOverflow: "ellipsis",
+                                whiteSpace: "nowrap",
+                                marginRight: "10px",
+                              }}
+                              noWrap
+                            >
                               {ele.productName}
                             </Typography>
                             <Divider width="2" height="24" bg="#d9d9d9" />
