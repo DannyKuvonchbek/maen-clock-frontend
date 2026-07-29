@@ -5,6 +5,7 @@ import TelegramIcon from "@mui/icons-material/Telegram";
 import YouTubeIcon from "@mui/icons-material/YouTube";
 import { Settings } from "./Settings";
 import "../../../css/index.css";
+import "../../../css/userPage.css";
 
 export default function UserPage() {
   return (

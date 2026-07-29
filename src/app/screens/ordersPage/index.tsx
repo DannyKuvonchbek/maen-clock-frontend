@@ -8,6 +8,7 @@ import PausedOrders from "./PausedOrders";
 import ProcessOrders from "./ProcessOrders";
 import FinishedOrders from "./FinishedOrders";
 import "../../../css/index.css";
+import "../../../css/order.css";
 
 export default function OrdersPage() {
   const [value, setValue] = useState("1");
