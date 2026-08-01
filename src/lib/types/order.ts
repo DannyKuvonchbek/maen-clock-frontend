@@ -14,17 +14,18 @@ export interface OrderItem {
   itemPrice: number;
   orderId: string;
   productId: string;
-  createAt: Date;
-  updateAt: Date;
+  createdAt: Date;
+  updatedAt: Date;
 }
 
 export interface Order {
+  _id: string;
   orderTotal: number;
   orderDelivery: number;
   orderStatus: OrderStatus;
   memberId: string;
-  createAt: Date;
-  updateAt: Date;
+  createdAt: Date;
+  updatedAt: Date;
   /** from aggregatios **/
   orderItems: OrderItem[];
   productData: Product[];
