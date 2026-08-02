@@ -4,6 +4,13 @@ import {
   ProductStatus,
 } from "../enums/product.enum";
 
+export interface ProductInquiry {
+  order: string;
+  page: number;
+  limit: number;
+  productCollection?: ProductCollection;
+  search?: string;
+}
 export interface Product {
   _id: string;
   productStatus: ProductStatus;
@@ -16,14 +23,6 @@ export interface Product {
   productDesc?: string;
   productImages: string[];
   productViews: number;
-  createAt: Date;
-  updateAt: Date;
-}
-
-export interface ProductInquiry {
-  order: string;
-  page: number;
-  limit: number;
-  productCollection?: ProductCollection;
-  search?: string;
+  createdAt: Date;
+  updatedAt: Date;
 }
