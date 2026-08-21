@@ -252,7 +252,7 @@ export default function Products(props: ProductsProps) {
                 products.map((product: Product) => {
                   const imagePath = `${serverApi}/${product.productImages[0]}`;
                   const sizeVolume =
-                    product.productCollection === ProductCollection.SPORTWATCH;
+                    product.productCollection === ProductCollection.LUXURYWATCH;
                   // ? product.productVolume + "Litre"
                   //  : product.productSize + " size";
 
