@@ -1,337 +1,1186 @@
-.user-page {
-	width: 100%;
-	height: auto;
-	display: flex;
-	background: #f8f8ff;
+/* .user-page {
+  width: 100%;
+  height: auto;
+  display: flex;
+  background: #f8f8ff;
 }
 
 .user-page .css-heg063-MuiTabs-flexContainer {
-	flex-direction: column;
+  flex-direction: column;
 }
 
 .user-page .css-mn3ro6-MuiTabs-indicator {
-	height: 0px;
-	width: 0px;
+  height: 0px;
+  width: 0px;
 }
 
 .user-page .css-1ujnqem-MuiTabs-root {
-	width: 100%;
+  width: 100%;
 }
 
 .user-page .my-page-frame {
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: row;
-	padding: 50px 0 50px 0;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  padding: 50px 0 50px 0;
 }
 
 .my-page-frame .my-page-left {
-	width: 70%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  width: 70%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .my-page-left .menu-name {
-	width: 100%;
-	height: 70px;
-	display: flex;
-	justify-content: center;
-	border-bottom: 1px solid #f8f8ff;
-	font-family: 'Poppins';
-	font-style: normal;
-	font-weight: 600;
-	font-size: 45px;
-	color: #f8f8ff;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #f8f8ff;
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 45px;
+  color: #f8f8ff;
 }
 
 .my-page-left .menu-content {
-	margin-top: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  margin-top: 10px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .my-page-left .write-content {
-	margin-top: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  margin-top: 10px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .user-page .menu-content .post-content {
-	margin-top: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  margin-top: 10px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .my-page-frame .my-page-right {
-	margin-left: 30px;
-	width: 30%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  margin-left: 30px;
+  width: 30%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .user-page .order-info-box {
-	position: relative;
-	padding: 20px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	background: #f6f2ff;
-	box-shadow: 15px 14px 4px rgba(0, 0, 0, 0.25), inset -1px 0px 16px 13px rgb(24 23 112 / 20%);
-	border-radius: 16px;
+  position: relative;
+  padding: 20px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f6f2ff;
+  box-shadow:
+    15px 14px 4px rgba(0, 0, 0, 0.25),
+    inset -1px 0px 16px 13px rgb(24 23 112 / 20%);
+  border-radius: 16px;
 }
 
 .user-page .order-info-box .settings-btn {
-	position: absolute;
-	top: 6%;
-	right: 19%;
-	cursor: pointer;
+  position: absolute;
+  top: 6%;
+  right: 19%;
+  cursor: pointer;
 }
 
 .user-page .order-info-box .order-user-img {
-	position: relative;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .user-page .order-info-box .order-user-img .order-user-avatar {
-	width: 150px;
-	height: 150px;
-	filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
-	border-radius: 37px;
+  width: 150px;
+  height: 150px;
+  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+  border-radius: 37px;
 }
 
 .user-page .order-info-box .order-user-icon-box {
-	position: absolute;
-	padding: 5px;
-	width: 37px;
-	height: 37px;
-	top: 81%;
-	right: 0;
-	display: flex;
-	background: rgb(209 209 209 / 33%);
-	border-radius: 37px;
+  position: absolute;
+  padding: 5px;
+  width: 37px;
+  height: 37px;
+  top: 81%;
+  right: 0;
+  display: flex;
+  background: rgb(209 209 209 / 33%);
+  border-radius: 37px;
 }
 
 .user-page .order-info-box .order-user-name {
-	margin-top: 10px;
-	font-family: 'Commissioner';
-	font-style: normal;
-	font-weight: 500;
-	font-size: 28px;
-	line-height: 36px;
-	color: #08090d;
+  margin-top: 10px;
+  font-family: "Commissioner";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 36px;
+  color: #08090d;
 }
 
 .user-page .order-info-box .order-user-prof {
-	font-family: 'Commissioner';
-	font-style: normal;
-	font-weight: 500;
-	font-size: 20px;
-	line-height: 36px;
-	color: #a1a1a1;
+  font-family: "Commissioner";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 36px;
+  color: #a1a1a1;
 }
 
 .user-page .order-info-box .user-media-box {
-	margin-top: 10px;
-	width: 60%;
-	display: flex;
-	flex-direction: row;
-	justify-content: space-between;
+  margin-top: 10px;
+  width: 60%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
 
 .user-page .order-info-box .user-desc {
-	margin-top: 30px;
-	width: 90%;
-	display: flex;
-	justify-content: center;
-	font-family: 'DM Sans';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 16px;
-	line-height: 24px;
-	color: #616164;
+  margin-top: 30px;
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #616164;
 }
 
 .user-page .order-info-box .css-1e3kzd4-MuiButtonBase-root-MuiButton-root {
-	margin-top: 15px;
-	min-width: 90%;
-	height: 44px;
-	text-transform: capitalize;
-	font-style: normal;
-	font-weight: 600;
-	font-size: 25px;
-	line-height: 38px;
-	color: #f8f8ff;
+  margin-top: 15px;
+  min-width: 90%;
+  height: 44px;
+  text-transform: capitalize;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 38px;
+  color: #f8f8ff;
 }
 
 .user-page .menu-box img {
-	width: 25px;
+  width: 25px;
 }
 
 .user-page .menu-box span {
-	margin-left: 30px;
-	font-family: 'Poppins';
-	font-style: normal;
-	font-weight: 600;
-	font-size: 25px;
-	line-height: 38px;
-	color: #000000;
+  margin-left: 30px;
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 38px;
+  color: #000000;
 }
 
 .user-page .settings {
-	width: 95%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  width: 95%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .user-page .settings .input-frame {
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: row;
-	justify-content: space-between;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
 
 .user-page .settings .short-input {
-	width: 49%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  width: 49%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 
 .user-page .settings .long-input {
-	width: 100%;
-	height: auto;
-	display: flex;
-	flex-direction: column;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
 }
 .user-page .settings .spec-label {
-	font-family: 'Source Serif Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 16px;
-	line-height: 25px;
-	color: #f8f8ff;
+  font-family: "Source Serif Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25px;
+  color: #f8f8ff;
 }
 
 .user-page .settings .spec-input {
-	position: relative;
-	margin-top: 10px;
-	padding-left: 20px;
-	width: 100%;
-	height: 54px;
-	border: none;
-	background: #f7f7f7;
-	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-	border-radius: 5px;
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 15px;
-	line-height: 26px;
-	color: #4f547b;
+  position: relative;
+  margin-top: 10px;
+  padding-left: 20px;
+  width: 100%;
+  height: 54px;
+  border: none;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  font-family: "GT Walsheim Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 26px;
+  color: #4f547b;
 }
 
 .user-page .settings .spec-textarea {
-	position: relative;
-	margin-top: 10px;
-	padding: 20px;
-	width: 100%;
-	height: 200px;
-	border: none;
-	background: #f7f7f7;
-	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-	border-radius: 5px;
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 15px;
-	line-height: 26px;
-	color: #4f547b;
+  position: relative;
+  margin-top: 10px;
+  padding: 20px;
+  width: 100%;
+  height: 200px;
+  border: none;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+  font-family: "GT Walsheim Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 26px;
+  color: #4f547b;
 }
 
 .user-page .settings .member-media-frame {
-	margin-top: 25px;
-	position: relative;
-	padding: 10px;
-	width: 100%;
-	height: auto;
-	display: flex;
-	border-radius: 5px;
+  margin-top: 25px;
+  position: relative;
+  padding: 10px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  border-radius: 5px;
 }
 
 .user-page .settings .member-media-frame .mb-image {
-	width: 100px;
-	height: 100px;
-	border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
 }
 
 .user-page .settings .media_change-box {
-	position: relative;
-	margin-left: 20px;
-	width: auto;
-	height: 100%;
-	display: flex;
-	flex-direction: column;
+  position: relative;
+  margin-left: 20px;
+  width: auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .user-page .settings .media-change-box span {
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 16px;
-	line-height: 18px;
-	color: #140342;
+  margin: 15px;
+  font-family: "GT Walsheim Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 18px;
+  color: #140342;
 }
 
 .user-page .settings .media-change-box p {
-	margin: 10px 0px 14px 0px;
-	font-family: 'GT Walsheim Pro';
-	font-style: normal;
-	font-weight: 400;
-	font-size: 14px;
-	line-height: 16px;
-	color: #4f547b;
+  margin: 10px 0px 14px 15px;
+  font-family: "GT Walsheim Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 16px;
+  color: #4f547b;
 }
 
 .user-page .settings .up-del-box {
-	position: relative;
-	width: 37px;
-	height: 37px;
-	display: flex;
-	background: #cbcbcb;
-	border-radius: 8px;
-	justify-content: center;
-	align-items: center;
+  margin: 13px;
+  position: relative;
+  width: 37px;
+  height: 37px;
+  display: flex;
+  background: #cbcbcb;
+  border-radius: 13px;
+  justify-content: center;
+  align-items: center;
 }
 
 .user-page .settings .up-del-box input {
-	position: absolute;
-	width: 20px;
-	height: 16px;
-	padding: 0;
-	background: red;
-	margin: -1px;
-	overflow: hidden;
-	clip: rect(0, 0, 0, 0);
-	border: 0;
+  position: absolute;
+  width: 20px;
+  height: 16px;
+  padding: 0;
+  background: red;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
 }
 
 .user-page .settings .save-box {
-	display: flex;
-	justify-content: flex-end;
-	margin-top: 25px;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+} */
+
+/* =========================================================
+   MAEN — USER / MY PAGE
+   Premium Watch Store Design
+   ========================================================= */
+
+.homepage .user-page,
+.user-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(196, 151, 75, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(135deg, #0b0b0b 0%, #111111 45%, #171717 100%);
+  color: #f4eee3;
+}
+
+/* =========================================================
+   TABS
+   ========================================================= */
+
+.user-page .css-heg063-MuiTabs-flexContainer {
+  flex-direction: column;
+}
+
+.user-page .css-mn3ro6-MuiTabs-indicator {
+  height: 0;
+  width: 0;
+}
+
+.user-page .css-1ujnqem-MuiTabs-root {
+  width: 100%;
+}
+
+/* =========================================================
+   MAIN PAGE
+   ========================================================= */
+
+.user-page .my-page-frame {
+  width: 100%;
+  min-height: 700px;
+  display: flex;
+  flex-direction: row;
+  padding: 55px 0;
+  gap: 35px;
+}
+
+/* =========================================================
+   LEFT SIDE
+   ========================================================= */
+
+.my-page-frame .my-page-left {
+  width: 70%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* =========================================================
+   SECTION TITLE
+   ========================================================= */
+
+.my-page-left .menu-name {
+  width: 100%;
+  min-height: 72px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+  padding-left: 10px;
+
+  border-bottom: 1px solid rgba(227, 192, 141, 0.18);
+
+  font-family: "Roboto Serif", Georgia, serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 34px;
+  letter-spacing: 1px;
+
+  color: #e3c08d;
+
+  text-shadow: 0 2px 12px rgba(227, 192, 141, 0.15);
+}
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.my-page-left .menu-content,
+.my-page-left .write-content,
+.user-page .menu-content .post-content {
+  margin-top: 25px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================================
+   RIGHT PROFILE PANEL
+   ========================================================= */
+
+.my-page-frame .my-page-right {
+  margin-left: 0;
+  width: 30%;
+  min-width: 300px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================================
+   PROFILE CARD
+   ========================================================= */
+
+.user-page .order-info-box {
+  position: relative;
+
+  width: 100%;
+  min-height: 500px;
+
+  padding: 38px 28px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.055),
+    rgba(255, 255, 255, 0.018)
+  );
+
+  border: 1px solid rgba(227, 192, 141, 0.22);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 25px 60px rgba(255, 255, 255, 0.35),
+    inset 0 1px 0 rgba(222, 211, 211, 0.06);
+
+  backdrop-filter: blur(18px);
+}
+
+/* subtle gold line */
+
+.user-page .order-info-box::before {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  left: 15%;
+  width: 70%;
+  height: 1px;
+
+  background: linear-gradient(90deg, transparent, #e3c08d, transparent);
+
+  opacity: 0.7;
+}
+
+/* =========================================================
+   SETTINGS ICON
+   ========================================================= */
+
+.user-page .order-info-box .settings-btn {
+  position: absolute;
+
+  top: 22px;
+  right: 22px;
+
+  cursor: pointer;
+
+  color: #e3c08d;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.user-page .order-info-box .settings-btn:hover {
+  color: #f5d49b;
+  transform: rotate(45deg);
+}
+
+/* =========================================================
+   USER AVATAR
+   ========================================================= */
+
+.user-page .order-info-box .order-user-img {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* gold ring around avatar */
+
+.user-page .order-info-box .order-user-img::before {
+  content: "";
+
+  position: absolute;
+
+  width: 166px;
+  height: 166px;
+
+  top: -8px;
+  left: -8px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(248, 246, 242, 0.5);
+
+  box-shadow: 0 0 25px rgba(227, 192, 141, 0.12);
+
+  pointer-events: none;
+}
+
+.user-page .order-info-box .order-user-img .order-user-avatar {
+  position: relative;
+
+  width: 150px;
+  height: 150px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 4px solid #6b6464;
+
+  filter: drop-shadow(0 10px 25px rgba(255, 254, 254, 0.45));
+
+  z-index: 2;
+}
+
+/* =========================================================
+   AVATAR EDIT ICON
+   ========================================================= */
+
+.user-page .order-info-box .order-user-icon-box {
+  position: absolute;
+
+  padding: 6px;
+
+  width: 38px;
+  height: 38px;
+
+  top: 82%;
+  right: -2px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #e3c08d;
+
+  /* border: 3px solid #e3c08d; */
+
+  border-radius: 50%;
+
+  color: #111;
+
+  z-index: 5;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.user-page .order-info-box .order-user-icon-box:hover {
+  transform: scale(1.08);
+  background: #f2d09d;
+}
+
+/* =========================================================
+   USER NAME
+   ========================================================= */
+
+.user-page .order-info-box .order-user-name {
+  margin-top: 25px;
+
+  font-family: "Roboto Serif", Georgia, serif;
+  font-style: normal;
+  font-weight: 600;
+
+  font-size: 27px;
+  line-height: 34px;
+
+  letter-spacing: 0.5px;
+
+  color: #f4eee3;
+
+  text-align: center;
+}
+
+/* =========================================================
+   USER PROFESSION
+   ========================================================= */
+
+.user-page .order-info-box .order-user-prof {
+  margin-top: 4px;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  color: #b9aa93;
+}
+
+/* =========================================================
+   SOCIAL MEDIA
+   ========================================================= */
+
+.user-page .order-info-box .user-media-box {
+  margin-top: 24px;
+
+  width: 55%;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 18px;
+
+  padding-bottom: 22px;
+
+  border-bottom: 1px solid rgba(227, 141, 141, 0.15);
+}
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.user-page .order-info-box .user-desc {
+  margin-top: 22px;
+
+  width: 88%;
+
+  display: flex;
+  justify-content: center;
+
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  font-weight: 300;
+
+  font-size: 14px;
+  line-height: 23px;
+
+  color: #aaa29a;
+
+  text-align: center;
+}
+
+/* =========================================================
+   PROFILE BUTTON
+   ========================================================= */
+
+.user-page .order-info-box .css-1e3kzd4-MuiButtonBase-root-MuiButton-root {
+  margin-top: 28px;
+
+  width: 90%;
+  min-width: 0;
+  height: 48px;
+
+  border-radius: 8px;
+
+  background: linear-gradient(135deg, #e3c08d, #b88a45);
+
+  color: #151515;
+
+  text-transform: uppercase;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  box-shadow: 0 8px 25px rgba(227, 192, 141, 0.15);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.user-page
+  .order-info-box
+  .css-1e3kzd4-MuiButtonBase-root-MuiButton-root:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 12px 30px rgba(227, 192, 141, 0.25);
+
+  background: linear-gradient(135deg, #f0d09b, #c79a54);
+}
+
+/* =========================================================
+   MENU
+   ========================================================= */
+
+.user-page .menu-box {
+  margin-top: 12px;
+
+  width: 100%;
+
+  padding: 17px 20px;
+
+  display: flex;
+  align-items: center;
+
+  border-radius: 10px;
+
+  background: transparent;
+
+  border: 1px solid transparent;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.user-page .menu-box:hover {
+  background: rgba(227, 192, 141, 0.055);
+
+  border-color: rgba(227, 192, 141, 0.15);
+
+  transform: translateX(4px);
+}
+
+.user-page .menu-box img {
+  width: 23px;
+
+  filter: brightness(0) saturate(100%) invert(78%) sepia(22%) saturate(750%)
+    hue-rotate(355deg);
+}
+
+.user-page .menu-box span {
+  margin-left: 20px;
+
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+
+  font-weight: 500;
+
+  font-size: 15px;
+  line-height: 24px;
+
+  letter-spacing: 0.4px;
+
+  color: #d8d0c5;
+}
+
+/* =========================================================
+   SETTINGS
+   ========================================================= */
+
+.user-page .settings {
+  width: 95%;
+  height: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 30px;
+
+  border-radius: 16px;
+
+  background: rgba(255, 254, 254, 0.025);
+
+  border: 1px solid rgba(227, 192, 141, 0.12);
+}
+
+/* =========================================================
+   INPUT ROW
+   ========================================================= */
+
+.user-page .settings .input-frame {
+  width: 100%;
+  height: auto;
+
+  display: flex;
+  flex-direction: row;
+
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.user-page .settings .short-input {
+  width: 49%;
+
+  height: auto;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.user-page .settings .long-input {
+  width: 100%;
+
+  height: auto;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================================================
+   LABEL
+   ========================================================= */
+
+.user-page .settings .spec-label {
+  margin-bottom: 3px;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  letter-spacing: 1px;
+  text-transform: uppercase;
+
+  color: #d7cfc4;
+}
+
+/* =========================================================
+   INPUT
+   ========================================================= */
+
+.user-page .settings .spec-input {
+  position: relative;
+
+  margin-top: 8px;
+
+  padding: 0 18px;
+
+  width: 100%;
+  height: 50px;
+
+  border: 1px solid rgba(227, 192, 141, 0.15);
+
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.045);
+
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.025);
+
+  border-radius: 8px;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 14px;
+
+  color: #f8f8f8;
+
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.user-page .settings .spec-input:focus {
+  border-color: rgba(227, 192, 141, 0.65);
+
+  background: rgba(227, 192, 141, 0.035);
+
+  box-shadow: 0 0 0 3px rgba(227, 192, 141, 0.06);
+}
+
+.user-page .settings .spec-input::placeholder {
+  color: #756f68;
+}
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.user-page .settings .spec-textarea {
+  position: relative;
+
+  margin-top: 8px;
+
+  padding: 17px 18px;
+
+  width: 100%;
+  height: 180px;
+
+  border: 1px solid rgba(227, 192, 141, 0.15);
+
+  outline: none;
+
+  resize: vertical;
+
+  background: rgba(255, 255, 255, 0.045);
+
+  border-radius: 8px;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 14px;
+  line-height: 24px;
+
+  color: #eee7dc;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.user-page .settings .spec-textarea:focus {
+  border-color: rgba(227, 192, 141, 0.65);
+
+  box-shadow: 0 0 0 3px rgba(227, 192, 141, 0.06);
+}
+
+/* =========================================================
+   MEMBER IMAGE
+   ========================================================= */
+
+.user-page .settings .member-media-frame {
+  margin-top: 28px;
+
+  position: relative;
+
+  padding: 18px;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  border: 1px solid rgba(227, 192, 141, 0.12);
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.user-page .settings .member-media-frame .mb-image {
+  width: 90px;
+  height: 90px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  border: 2px solid rgba(227, 192, 141, 0.45);
+}
+
+/* =========================================================
+   MEDIA CHANGE
+   ========================================================= */
+
+.user-page .settings .media_change-box,
+.user-page .settings .media-change-box {
+  position: relative;
+
+  margin-left: 20px;
+
+  width: auto;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.user-page .settings .media-change-box span {
+  margin: 5px 0;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  color: #e3c08d;
+}
+
+.user-page .settings .media-change-box p {
+  margin: 5px 0;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 12px;
+
+  line-height: 19px;
+
+  color: #77716a;
+}
+
+/* =========================================================
+   UPLOAD / DELETE BUTTON
+   ========================================================= */
+
+.user-page .settings .up-del-box {
+  margin: 8px;
+
+  position: relative;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+
+  background: w;
+
+  border: 1px solid rgba(250, 250, 249, 0.2);
+
+  border-radius: 8px;
+
+  justify-content: center;
+  align-items: center;
+
+  color: #f9f9f7;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.user-page .settings .up-del-box:hover {
+  background: rgba(253, 253, 253, 0.15);
+
+  border-color: rgba(246, 243, 239, 0.45);
+}
+
+.user-page .settings .up-del-box input {
+  position: absolute;
+
+  width: 20px;
+  height: 16px;
+
+  padding: 0;
+
+  margin: -1px;
+
+  overflow: hidden;
+
+  clip: rect(0, 0, 0, 0);
+
+  border: 0;
+}
+
+/* =========================================================
+   SAVE BUTTON AREA
+   ========================================================= */
+
+.user-page .settings .save-box {
+  display: flex;
+
+  justify-content: flex-end;
+
+  margin-top: 28px;
+
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(251, 251, 249, 0.12);
+}
+
+/* =========================================================
+   NO DATA
+   ========================================================= */
+
+.user-page .no-data {
+  width: 100%;
+  min-height: 250px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 20px;
+
+  color: #e3c08d;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+  .my-page-frame .my-page-left {
+    width: 65%;
+  }
+
+  .my-page-frame .my-page-right {
+    width: 35%;
+    min-width: 280px;
+  }
+
+  .user-page .order-info-box {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .user-page .my-page-frame {
+    flex-direction: column;
+    padding: 35px 20px;
+  }
+
+  .my-page-frame .my-page-left,
+  .my-page-frame .my-page-right {
+    width: 100%;
+  }
+
+  .my-page-frame .my-page-right {
+    margin-top: 25px;
+  }
+
+  .user-page .settings {
+    width: 100%;
+  }
+}
+
+@media (max-width: 550px) {
+  .user-page .my-page-left .menu-name {
+    font-size: 27px;
+  }
+
+  .user-page .settings .input-frame {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .user-page .settings .short-input {
+    width: 100%;
+  }
+
+  .user-page .order-info-box {
+    min-height: auto;
+  }
 }

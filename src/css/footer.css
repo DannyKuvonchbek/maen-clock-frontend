@@ -1,4 +1,4 @@
-.foot-desc-txt {
+/* .foot-desc-txt {
   margin-top: 22px;
   font-family: "Poppins";
   font-style: normal;
@@ -91,4 +91,121 @@
 
 .foot-category-title:hover:after {
   transform: scaleX(1);
+} */
+
+.foot-desc-txt {
+  max-width: 330px;
+  margin-top: 22px;
+
+  color: rgba(235, 242, 251, 0.7);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.sns-context {
+  width: auto;
+  margin-top: 22px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.sns-context img {
+  width: 20px;
+  height: 20px;
+  opacity: 0.7;
+  filter: brightness(0) invert(1);
+  transition: all 0.25s ease;
+}
+
+.sns-context img:hover {
+  opacity: 1;
+  filter: none;
+  transform: translateY(-3px);
+}
+
+.foot-category-title {
+  position: relative;
+  width: max-content;
+
+  color: var(--watch-gold-light);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.foot-category-title::after {
+  content: "";
+  display: block;
+
+  width: 32px;
+  height: 2px;
+  margin-top: 8px;
+
+  background: var(--watch-gold);
+  border-radius: 10px;
+}
+
+.foot-category-link {
+  min-width: 140px;
+  height: auto;
+  margin-top: 22px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.foot-category-link a {
+  color: rgba(235, 242, 251, 0.68);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.foot-category-link a:hover {
+  color: var(--watch-gold-light);
+  transform: translateX(4px);
+}
+
+.find-us {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.find-us span {
+  min-width: 18px;
+  color: var(--watch-gold-light);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.find-us div {
+  color: rgba(235, 242, 251, 0.68);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.copyright-txt {
+  margin-top: 28px;
+  color: rgba(235, 242, 251, 0.48);
+  font-size: 12px;
+}
+
+@media (max-width: 800px) {
+  .foot-desc-txt {
+    max-width: 100%;
+  }
+
+  .foot-category-link {
+    min-width: 110px;
+  }
 }

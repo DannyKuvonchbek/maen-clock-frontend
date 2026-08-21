@@ -1,4 +1,4 @@
-.help-page {
+/* .help-page {
   width: 100%;
   height: auto;
   display: flex;
@@ -179,4 +179,219 @@
   font-size: 15px;
   line-height: 26px;
   color: #4f547b;
+} */
+
+.help-page {
+  width: 100%;
+  min-height: calc(100vh - 120px);
+  padding: 70px 0;
+
+  background: var(--watch-cream);
+}
+
+.help-page .help-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.help-page .help-menu {
+  width: 100%;
+  min-height: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.help-page .help-menu .MuiTabs-root {
+  min-height: 50px;
+}
+
+.help-page .help-menu .MuiTabs-flexContainer {
+  justify-content: center;
+  gap: 35px;
+}
+
+.help-page .help-menu .MuiTab-root {
+  min-width: 100px;
+  color: var(--watch-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.help-page .help-menu .Mui-selected {
+  color: var(--watch-blue);
+}
+
+.help-page .help-menu .MuiTabs-indicator {
+  height: 3px;
+  background: var(--watch-gold);
+  border-radius: 10px;
+}
+
+.help-page .help-main-content {
+  width: 100%;
+}
+
+.help-page .rules-box,
+.help-page .admin-letter-box {
+  width: 100%;
+  padding: 36px;
+
+  background: #ffffff;
+  border: 1px solid var(--watch-border);
+  border-radius: 18px;
+  box-shadow: var(--watch-shadow);
+}
+
+.rules-box .rules-frame {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.rules-box .rules-frame p {
+  margin: 0;
+  padding: 17px 0;
+
+  color: var(--watch-muted);
+  border-bottom: 1px solid var(--watch-border);
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.help-page .accordion-menu {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.help-page .accordion-menu .MuiAccordion-root {
+  overflow: hidden;
+
+  border: 1px solid var(--watch-border);
+  border-radius: 12px !important;
+  box-shadow: none;
+}
+
+.help-page .accordion-menu .MuiAccordionSummary-root {
+  min-height: 58px;
+  color: var(--watch-navy);
+  background: var(--watch-white);
+}
+
+.help-page .accordion-menu .MuiAccordionSummary-root:hover {
+  background: var(--watch-sky);
+}
+
+.help-page .accordion-menu .MuiTypography-root {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.help-page .accordion-menu .MuiAccordionDetails-root {
+  color: var(--watch-muted);
+  background: var(--watch-sky);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.help-page .admin-letter-container {
+  width: 100%;
+}
+
+.help-page .admin-letter-frame {
+  display: flex;
+  flex-direction: column;
+}
+
+.help-page .admin-letter-frame span {
+  color: var(--watch-navy);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.help-page .admin-letter-frame p {
+  margin-top: 9px;
+  color: var(--watch-muted);
+  font-size: 14px;
+}
+
+.help-page .admin-letter-frame .admin-input-box {
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.help-page .admin-letter-frame .admin-input-box label {
+  margin-bottom: 8px;
+  color: var(--watch-navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.help-page .admin-letter-frame .admin-input-box input,
+.help-page .admin-letter-frame .admin-input-box textarea {
+  width: 100%;
+  padding: 13px 15px;
+
+  color: var(--watch-text);
+  background: var(--watch-cream);
+  border: 1px solid var(--watch-border);
+  border-radius: 8px;
+  outline: none;
+
+  font-size: 13px;
+}
+
+.help-page .admin-letter-frame .admin-input-box input {
+  height: 48px;
+}
+
+.help-page .admin-letter-frame .admin-input-box textarea {
+  min-height: 145px;
+  resize: vertical;
+}
+
+.help-page .admin-letter-frame .admin-input-box input:focus,
+.help-page .admin-letter-frame .admin-input-box textarea:focus {
+  border-color: var(--watch-blue);
+  box-shadow: 0 0 0 3px rgba(57, 120, 200, 0.12);
+}
+
+.help-page .admin-letter-frame button {
+  min-width: 125px;
+  height: 44px;
+
+  color: #ffffff;
+  background: var(--watch-blue);
+  border-radius: 22px;
+
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .help-page {
+    padding: 40px 0;
+  }
+
+  .help-page .help-menu .MuiTabs-flexContainer {
+    gap: 2px;
+  }
+
+  .help-page .help-menu .MuiTab-root {
+    min-width: 80px;
+    padding: 10px 6px;
+    font-size: 10px;
+  }
+
+  .help-page .rules-box,
+  .help-page .admin-letter-box {
+    padding: 22px;
+  }
 }

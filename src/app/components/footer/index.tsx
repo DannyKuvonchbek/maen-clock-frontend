@@ -20,12 +20,13 @@ export default function Footer() {
         <Stack direction={"row"} sx={{ mt: "94px" }}>
           <Stack direction={"column"} style={{ width: "340px" }}>
             <Box>
-              <img width={"100px"} src={"/icons/burak.svg"} />
+              <img width={"100px"} src={"/icons/maen_1.png"} />
             </Box>
             <Box className={"foot-desc-txt"}>
-              Focusing on the gourmet Turkish breakfast as well as the youth
-              society, CZN Burak Gurme aims to bring Turkish cuisine back. CZN
-              Burak Gurme creates an illusion with its cuisine.
+              Focused on timeless design and precision craftsmanship, MAEN
+              creates refined timepieces for those who appreciate true elegance.
+              Every watch is carefully designed to combine modern character with
+              classic watchmaking, creating a timepiece made to last.
             </Box>
             <Box className="sns-context">
               <img src={"/icons/facebook.svg"} />
@@ -56,15 +57,15 @@ export default function Footer() {
                 >
                   <Stack direction={"row"} className={"find-us"}>
                     <span>L.</span>
-                    <div>Downtown, Dubai</div>
+                    <div>CANADA TORONTO</div>
                   </Stack>
                   <Stack direction={"row"} className={"find-us"}>
                     <span>P.</span>
-                    <div>+971 4 554 7777</div>
+                    <div>+1 416 555 0123</div>
                   </Stack>
                   <Stack direction={"row"} className={"find-us"}>
                     <span>E.</span>
-                    <div>devexuz@gmail.com</div>
+                    <div>maenwatchs@gmail.com</div>
                   </Stack>
                   <Stack direction={"row"} className={"find-us"}>
                     <span>H.</span>
@@ -80,7 +81,7 @@ export default function Footer() {
           sx={{ mt: "80px" }}
         ></Stack>
         <Stack className={"copyright-txt"}>
-          © Copyright Devex Global, All rights reserved.
+          © Copyright Maen Watchs Global, All rights reserved.
         </Stack>
       </Container>
     </Footers>

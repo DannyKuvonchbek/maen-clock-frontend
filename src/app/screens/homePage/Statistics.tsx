@@ -8,23 +8,23 @@ export default function Statistics() {
       <Container>
         <Stack className="info">
           <Stack className="static-box">
-            <Box className="static-num">12</Box>
-            <Box className="static-text">Restaurants</Box>
+            <Box className="static-num">10+</Box>
+            <Box className="static-text">Years of Excellence</Box>
           </Stack>
           <Divider height="64" width="2" bg="#E3C08D" />
           <Stack className="static-box">
-            <Box className="static-num">8</Box>
-            <Box className="static-text">Experience</Box>
+            <Box className="static-num">25+</Box>
+            <Box className="static-text">Signature Collections</Box>
           </Stack>
           <Divider height="64" width="2" bg="#E3C08D" />
           <Stack className="static-box">
-            <Box className="static-num">50+</Box>
-            <Box className="static-text">Menu</Box>
+            <Box className="static-num">50K+</Box>
+            <Box className="static-text">Timepieces Crafted</Box>
           </Stack>
           <Divider height="64" width="2" bg="#E3C08D" />
           <Stack className="static-box">
-            <Box className="static-num">200+</Box>
-            <Box className="static-text">Clients</Box>
+            <Box className="static-num">40K+</Box>
+            <Box className="static-text">MAEN Clients</Box>
           </Stack>
         </Stack>
       </Container>

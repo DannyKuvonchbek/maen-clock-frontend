@@ -21,6 +21,7 @@ import { serverApi } from "../../../lib/config";
 import { create } from "@mui/material/styles/createTransitions";
 import { useHistory } from "react-router-dom";
 import { CartItem } from "../../../lib/types/search";
+import { margin } from "@mui/system";
 
 /** REDUX SLICE SELECTOR **/
 const actionDispatch = (dispatch: Dispatch) => ({
@@ -42,7 +43,7 @@ export default function Products(props: ProductsProps) {
     page: 1,
     limit: 8,
     order: "createdAt",
-    productCollection: ProductCollection.DISH,
+    productCollection: ProductCollection.LUXURYWATCH,
     search: "",
   });
 
@@ -97,7 +98,14 @@ export default function Products(props: ProductsProps) {
         <Stack flexDirection={"column"} alignItems={"center"}>
           <Stack className={"avatar-big-box"}>
             <Stack className={"top-text"}>
-              <p>Bumarak Restaurant</p>
+              <Box>
+                <img
+                  width={"500px"}
+                  src={"/icons/maen_2.png"}
+                  style={{ marginLeft: "300px" }}
+                />
+              </Box>
+              {/* <p>MAEN COLECCTION</p> */}
               <Stack className={"single-search-big-box"}>
                 <input
                   type={"search"}
@@ -167,69 +175,75 @@ export default function Products(props: ProductsProps) {
                 <Button
                   variant={"contained"}
                   color={
-                    productSearch.productCollection === ProductCollection.OTHER
+                    productSearch.productCollection ===
+                    ProductCollection.SPORTWATCH
                       ? "primary"
                       : "secondary"
                   }
                   onClick={() =>
-                    searchCollectionHandler(ProductCollection.OTHER)
+                    searchCollectionHandler(ProductCollection.SPORTWATCH)
                   }
                 >
-                  Other
+                  SPORT
                 </Button>
                 <Button
                   variant={"contained"}
                   color={
                     productSearch.productCollection ===
-                    ProductCollection.DESSERT
+                    ProductCollection.FASHIONWATCH
                       ? "primary"
                       : "secondary"
                   }
                   onClick={() =>
-                    searchCollectionHandler(ProductCollection.DESSERT)
+                    searchCollectionHandler(ProductCollection.FASHIONWATCH)
                   }
                 >
-                  Dessert
+                  FASHION
                 </Button>
+                {/* <Button
+                  variant={"contained"}
+                  color={
+                    productSearch.productCollection ===
+                    ProductCollection.CLASSICWATCH
+                      ? "primary"
+                      : "secondary"
+                  }
+                  onClick={() =>
+                    searchCollectionHandler(ProductCollection.CLASSICWATCH)
+                  }
+                >
+                  classic
+                </Button> */}
                 <Button
                   variant={"contained"}
                   color={
-                    productSearch.productCollection === ProductCollection.DRINK
+                    productSearch.productCollection ===
+                    ProductCollection.LUXURYWATCH
                       ? "primary"
                       : "secondary"
                   }
                   onClick={() =>
-                    searchCollectionHandler(ProductCollection.DRINK)
+                    searchCollectionHandler(ProductCollection.LUXURYWATCH)
                   }
                 >
-                  Drink
+                  luxury
                 </Button>
-                <Button
-                  variant={"contained"}
-                  color={
-                    productSearch.productCollection === ProductCollection.SALAD
-                      ? "primary"
-                      : "secondary"
-                  }
-                  onClick={() =>
-                    searchCollectionHandler(ProductCollection.SALAD)
-                  }
-                >
-                  Salad
-                </Button>
-                <Button
-                  variant={"contained"}
-                  color={
-                    productSearch.productCollection === ProductCollection.DISH
-                      ? "primary"
-                      : "secondary"
-                  }
-                  onClick={() =>
-                    searchCollectionHandler(ProductCollection.DISH)
-                  }
-                >
-                  Dish
-                </Button>
+                {
+                  <Button
+                    variant={"contained"}
+                    color={
+                      productSearch.productCollection ===
+                      ProductCollection.CLASSICWATCH
+                        ? "primary"
+                        : "secondary"
+                    }
+                    onClick={() =>
+                      searchCollectionHandler(ProductCollection.CLASSICWATCH)
+                    }
+                  >
+                    classic
+                  </Button>
+                }
               </div>
             </Stack>
 
@@ -238,9 +252,9 @@ export default function Products(props: ProductsProps) {
                 products.map((product: Product) => {
                   const imagePath = `${serverApi}/${product.productImages[0]}`;
                   const sizeVolume =
-                    product.productCollection === ProductCollection.DRINK
-                      ? product.productVolume + "Litre"
-                      : product.productSize + " size";
+                    product.productCollection === ProductCollection.SPORTWATCH;
+                  // ? product.productVolume + "Litre"
+                  //  : product.productSize + " size";
 
                   return (
                     <Stack
@@ -252,7 +266,7 @@ export default function Products(props: ProductsProps) {
                         className={"product-img"}
                         sx={{ backgroundImage: `url(${imagePath})` }}
                       >
-                        <div className={"product-sale"}>{sizeVolume}</div>
+                        {/* <div className={"product-sale"}>{sizeVolume}</div> */}
                         <Button
                           className={"shop-btn"}
                           onClick={(e) => {
@@ -329,20 +343,24 @@ export default function Products(props: ProductsProps) {
 
       <div className={"brands-logo"}>
         <Container className={"family-brands"}>
-          <Box className={"category-title"}>Our Family Brands</Box>
+          <Box className={"category-title"}>Our Brands</Box>
           <Stack className={"brand-list"}>
             <Box className={"review-box"}>
-              <img src={"/img/gurme.webp"} />
+              <video autoPlay={true} loop muted playsInline data-video-media="">
+                <source type="video/mp4" src="video/maen_ourfamily.mp4" />
+              </video>
+            </Box>
+            {/* <Box className={"review-box"}>
+              <video autoPlay={true} loop muted playsInline data-video-media="">
+                <source type="video/mp4" src="video/maen video.mp4" />
+              </video>
+            </Box> */}
+            {/*<Box className={"review-box"}>
+              <img src={"/img/our_family.jpeg"} />
             </Box>
             <Box className={"review-box"}>
               <img src={"/img/gurme.webp"} />
-            </Box>
-            <Box className={"review-box"}>
-              <img src={"/img/gurme.webp"} />
-            </Box>
-            <Box className={"review-box"}>
-              <img src={"/img/gurme.webp"} />
-            </Box>
+            </Box> */}
           </Stack>
         </Container>
       </div>
@@ -351,9 +369,16 @@ export default function Products(props: ProductsProps) {
         <Container>
           <Stack className={"address-area"}>
             <Box className={"title"}>Our address</Box>
-            <iframe
+            {/* <iframe
               style={{ marginTop: "60px" }}
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d96326.03685561026!2d28.92022666528895!3d41.02112846139867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab82bea99445f%3A0x6ed7f4baceb4476c!2sMaiden&#39;s%20Tower!5e0!3m2!1sen!2skr!4v1757106097524!5m2!1sen!2skr"
+              width="1320"
+              height="500"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe> */}
+            <iframe
+              style={{ marginTop: "60px" }}
+              src="https://www.google.com/maps?q=Toronto,Canada&output=embed"
               width="1320"
               height="500"
               referrerPolicy="no-referrer-when-downgrade"
