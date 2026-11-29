@@ -1552,9 +1552,9 @@
 
 .MuiDialog-paper,
 .MuiModal-root .MuiBox-root {
-  background: #0b0b0b !important;
-  color: #f5f0e8 !important;
-  border: 1px solid rgba(215, 182, 134, 0.35) !important;
+  background: #fffdfd !important;
+  color: #050505 !important;
+  /* border: 1px solid rgba(211, 128, 4, 0.35) !important; */
 }
 
 /* Signup title */
@@ -1623,7 +1623,7 @@
   font-weight: 600 !important;
   letter-spacing: 1.5px !important;
 
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35) !important;
+  box-shadow: 0 8px 25px rgba(255, 254, 254, 0.35) !important;
 
   transition: all 0.3s ease !important;
 }
@@ -1635,4 +1635,418 @@
   transform: translateY(-2px);
 
   box-shadow: 0 12px 30px rgba(215, 182, 134, 0.2) !important;
+}
+
+/*BASKET*/
+/* =========================================================
+   MAEN BASKET
+   ========================================================= */
+
+.basket-frame {
+  position: relative;
+  width: 450px;
+  max-width: 92vw;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+
+  background: #ffffff !important;
+  color: #111111 !important;
+
+  border-radius: 14px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   CART HEADER
+   ========================================================= */
+
+.basket-frame .all-check-box {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #f7f3eb;
+  color: #222222;
+
+  border-bottom: 1px solid #d7b686;
+  border-radius: 9px;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   PRODUCTS AREA
+   ========================================================= */
+
+.basket-frame .orders-main-wrapper {
+  position: relative;
+
+  width: 100%;
+  height: 260px;
+
+  margin-top: 10px;
+
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.basket-frame .orders-wrapper {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  box-sizing: border-box;
+}
+
+/* Scrollbar */
+
+.basket-frame .orders-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+
+.basket-frame .orders-wrapper::-webkit-scrollbar-track {
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+
+.basket-frame .orders-wrapper::-webkit-scrollbar-thumb {
+  background: #d7b686;
+  border-radius: 10px;
+}
+
+/* =========================================================
+   PRODUCT
+   ========================================================= */
+
+.basket-frame .basket-info-box {
+  position: relative;
+
+  width: 100%;
+  min-height: 76px;
+
+  margin-top: 7px;
+  padding: 8px 38px 8px 8px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  gap: 10px;
+
+  background: #ffffff;
+
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+
+  box-sizing: border-box;
+
+  transition: 0.2s ease;
+}
+
+.basket-frame .basket-info-box:hover {
+  border-color: #d7b686;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+/* =========================================================
+   PRODUCT IMAGE
+   ========================================================= */
+
+.basket-frame .basket-info-box .product-img {
+  flex-shrink: 0;
+
+  width: 56px;
+  height: 56px;
+
+  object-fit: cover;
+
+  border-radius: 9px;
+
+  filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.15));
+}
+
+/* =========================================================
+   PRODUCT NAME
+   ========================================================= */
+
+.basket-frame .basket-info-box .product-name {
+  flex: 1;
+
+  min-width: 0;
+
+  margin-left: 2px;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+
+  line-height: 19px;
+
+  color: #111111 !important;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* =========================================================
+   PRODUCT PRICE
+   ========================================================= */
+
+.basket-frame .basket-info-box .product-price {
+  width: 90px;
+  flex-shrink: 0;
+
+  margin: 0;
+
+  text-align: right;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 18px;
+
+  color: #333333 !important;
+}
+
+/* =========================================================
+   DELETE PRODUCT
+   ========================================================= */
+
+.basket-frame .cancel-btn {
+  position: absolute;
+
+  top: 6px;
+  right: 6px;
+
+  z-index: 5;
+
+  cursor: pointer;
+}
+
+.basket-frame .cancel-btn svg {
+  font-size: 18px;
+  color: #999999;
+  transition: 0.2s ease;
+}
+
+.basket-frame .cancel-btn:hover svg {
+  color: #b23b3b;
+  transform: scale(1.08);
+}
+
+/* =========================================================
+   QUANTITY BUTTONS
+   ========================================================= */
+
+.basket-frame .col-2 {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+}
+
+.basket-frame .col-2 button {
+  width: 30px;
+  height: 30px;
+
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 7px;
+  border: 1px solid #dddddd;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+/* MINUS */
+
+.basket-frame .col-2 button.remove {
+  background: #f5f5f5;
+  color: #333333;
+}
+
+/* PLUS */
+
+.basket-frame .col-2 button.add {
+  background: #d7b686;
+  color: #111111;
+
+  border-color: #d7b686;
+}
+
+/* Hover */
+
+.basket-frame .col-2 button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.basket-frame .col-2 button.remove:hover {
+  background: #e9e9e9;
+}
+
+.basket-frame .col-2 button.add:hover {
+  background: #c9a56d;
+}
+
+/* =========================================================
+   ORDER FOOTER
+   ========================================================= */
+
+.basket-frame .basket-order {
+  width: 100%;
+  min-height: 68px;
+
+  margin-top: 10px;
+  padding: 10px 6px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  border-top: 1px solid #dddddd;
+
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   TOTAL PRICE
+   ========================================================= */
+
+.basket-frame .basket-order .price {
+  flex: 1;
+
+  width: auto;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+
+  line-height: 20px;
+
+  color: #222222 !important;
+}
+
+/* =========================================================
+   ORDER BUTTON
+   ========================================================= */
+
+.basket-frame .basket-order button {
+  flex-shrink: 0;
+
+  min-width: 105px;
+  height: 42px;
+
+  padding: 0 18px;
+
+  background: #d7b686 !important;
+  color: #111111 !important;
+
+  border: 1px solid #c9a56d !important;
+  border-radius: 8px !important;
+
+  font-family: "Poppins", sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+
+  text-transform: none !important;
+
+  box-shadow: none !important;
+
+  transition: all 0.2s ease;
+}
+
+.basket-frame .basket-order button:hover {
+  background: #c9a56d !important;
+
+  transform: translateY(-1px);
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+  .basket-frame {
+    width: 330px;
+    max-width: 92vw;
+  }
+
+  .basket-frame .basket-info-box {
+    gap: 7px;
+    padding-right: 35px;
+  }
+
+  .basket-frame .basket-info-box .product-img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .basket-frame .basket-info-box .product-name {
+    font-size: 13px;
+  }
+
+  .basket-frame .basket-info-box .product-price {
+    width: 65px;
+    font-size: 12px;
+  }
+
+  .basket-frame .col-2 {
+    gap: 4px;
+  }
+
+  .basket-frame .col-2 button {
+    width: 27px;
+    height: 27px;
+  }
+
+  .basket-frame .basket-order {
+    gap: 8px;
+  }
+
+  .basket-frame .basket-order .price {
+    font-size: 12px;
+  }
+
+  .basket-frame .basket-order button {
+    min-width: 90px;
+    padding: 0 12px;
+  }
 }

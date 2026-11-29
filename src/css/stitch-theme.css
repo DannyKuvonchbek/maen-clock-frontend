@@ -1,0 +1,130 @@
+:root {
+  --watch-cream: #f9f9ff;
+  --watch-white: #ffffff;
+  --watch-navy: #465d81;
+  --watch-blue: #6b82a8;
+  --watch-gold: #e5b6b6;
+  --watch-gold-light: #7a5555;
+  --watch-ink: #161c27;
+  --watch-muted: #64748b;
+  --watch-line: #e2e8f0;
+}
+
+html, body, #root { min-height: 100%; }
+body { background: #f9f9ff; color: #161c27; }
+.App { background: #f9f9ff; color: #161c27; }
+
+.home-navbar {
+  min-height: 690px !important;
+  background:
+    radial-gradient(ellipse at 18% 60%, rgba(107,130,168,.12), transparent 43%),
+    linear-gradient(120deg, #f9f9ff 0%, #f1f3ff 56%, #fff 100%) !important;
+  color: #161c27 !important;
+}
+.home-navbar::before {
+  width: 600px !important; height: 600px !important; right: 2% !important; top: 90px !important;
+  background: radial-gradient(circle, rgba(229,182,182,.20), rgba(107,130,168,.08) 42%, transparent 72%) !important;
+}
+.home-navbar::after { height: 70px !important; background: linear-gradient(to top, #f9f9ff, transparent) !important; }
+.home-navbar .navbar-container { width: min(1440px, calc(100% - 64px)) !important; margin-top: 22px !important; }
+.home-navbar .navbar-container .menu {
+  height: 76px !important; padding: 0 24px !important; border: 1px solid rgba(107,130,168,.16) !important;
+  border-radius: 18px !important; background: rgba(255,255,255,.84) !important;
+  box-shadow: 0 12px 32px rgba(45,50,62,.06) !important; backdrop-filter: blur(16px);
+}
+.home-navbar .navbar-container .menu .brand-logo { filter: none !important; }
+.home-navbar .navbar-container .menu .links { gap: clamp(16px, 2.5vw, 38px) !important; }
+.home-navbar .hover-line a, .home-navbar .underline a { color: #2d323e !important; }
+.home-navbar .hover-line a:hover { color: #465d81 !important; }
+.home-navbar .hover-line::after, .home-navbar .underline::after { background: #6b82a8 !important; }
+.home-navbar .navbar-container .header-frame {
+  margin-top: 52px !important; min-height: 510px !important; align-items: center !important;
+  gap: 48px !important;
+}
+.home-navbar .navbar-container .header-frame .detail { width: min(50%, 610px) !important; padding-left: 12px !important; }
+.home-navbar .navbar-container .header-frame .detail::before {
+  content: "MAEN WATCH  •  HAUTE HORLOGERIE" !important; color: #465d81 !important;
+  background: rgba(229,182,182,.16) !important; border-color: rgba(122,85,85,.12) !important;
+  letter-spacing: 1.8px !important;
+}
+.home-navbar .navbar-container .header-frame .detail .head-main-txt {
+  width: 100% !important; color: #161c27 !important; text-shadow: none !important;
+  font-family: "Playfair Display", Georgia, serif !important; font-size: clamp(42px, 5vw, 68px) !important;
+  line-height: 1.06 !important; letter-spacing: -1.5px !important;
+}
+.home-navbar .navbar-container .header-frame .detail .wel-txt {
+  color: #465d81 !important; text-shadow: none !important; font-size: clamp(20px, 2.3vw, 30px) !important;
+}
+.home-navbar .navbar-container .header-frame .detail .service-txt {
+  width: min(100%, 500px) !important; color: #64748b !important; font-size: 16px !important;
+}
+.home-navbar .navbar-container .detail .signup .signup-button {
+  background: #465d81 !important; color: #fff !important; border: 0 !important; border-radius: 999px !important;
+  box-shadow: 0 8px 20px rgba(70,93,129,.20) !important;
+}
+.home-navbar .navbar-container .detail .signup .signup-button:hover { background: #354967 !important; }
+.home-navbar .navbar-container .logo-frame {
+  width: min(48%, 590px) !important; height: 440px !important; overflow: visible !important;
+}
+.home-navbar .navbar-container .logo-frame::before {
+  width: 90% !important; height: 90% !important; background: radial-gradient(circle, rgba(107,130,168,.17), rgba(229,182,182,.1) 48%, transparent 72%) !important;
+}
+.home-navbar .navbar-container .logo-frame .logo-img {
+  border: 12px solid rgba(255,255,255,.92); border-radius: 28px;
+  background-image: url("../../public/img/LUNAR-CLASSIC.jpeg") !important; background-size: cover !important;
+  background-position: center !important; opacity: 1 !important; filter: drop-shadow(0 24px 48px rgba(45,50,62,.15)) !important;
+}
+
+.static-frame {
+  position: relative !important; height: auto !important; min-height: 150px !important; padding: 22px 0 !important;
+  background: #fff !important; border: 1px solid #eff2f8 !important; border-radius: 24px !important;
+  box-shadow: 0 12px 32px rgba(45,50,62,.04) !important; margin: -24px auto 40px !important; width: min(1440px, calc(100% - 64px)) !important;
+}
+.static-frame::before { display: none !important; }
+.static-frame .info { min-height: 110px !important; }
+.static-frame .static-num { color: #465d81 !important; font-family: "Playfair Display", Georgia, serif !important; }
+.static-frame .static-text { color: #64748b !important; }
+.homepage .popular-dishes-frame, .homepage .new-products-frame, .homepage .active-users-frame, .homepage .events-frame {
+  background: #f9f9ff !important;
+}
+.homepage .popular-dishes-frame::before, .homepage .new-products-frame::before, .homepage .active-users-frame::before, .homepage .events-frame::before { opacity: .18 !important; }
+.homepage .popular-dishes-frame .category-title, .homepage .new-products-frame .category-title,
+.homepage .active-users-frame .category-title, .homepage .events-frame .category-title {
+  color: #161c27 !important; font-family: "Playfair Display", Georgia, serif !important;
+}
+.homepage .popular-dishes-frame .cards-frame .card, .homepage .new-products-frame .main .card,
+.homepage .active-users-frame .cards-frame .card, .homepage .events-frame .events-info-frame {
+  border: 1px solid #eff2f8 !important; border-radius: 18px !important; box-shadow: 0 12px 32px rgba(45,50,62,.05) !important;
+}
+.homepage .popular-dishes-frame .no-data, .homepage .new-products-frame .no-data { color: #6b82a8 !important; }
+.other-navbar {
+  background:
+    radial-gradient(ellipse at 75% 40%, rgba(229,182,182,.2), transparent 45%),
+    linear-gradient(120deg, #f9f9ff, #f1f3ff) !important;
+  color: #161c27 !important;
+}
+.other-navbar::before, .other-navbar::after { opacity: .12 !important; }
+.other-navbar .navbar-container .menu { background: rgba(255,255,255,.82) !important; border-color: rgba(107,130,168,.16) !important; }
+.other-navbar .navbar-container .menu a { color: #2d323e !important; }
+footer, .footer, [class*="Footer"] { color: #2d323e; }
+@media (max-width: 900px) {
+  .home-navbar { min-height: auto !important; }
+  .home-navbar .navbar-container { width: min(100% - 32px, 680px) !important; }
+  .home-navbar .navbar-container .menu { padding: 0 14px !important; }
+  .home-navbar .navbar-container .menu .links { gap: 12px !important; }
+  .home-navbar .navbar-container .header-frame { margin-top: 32px !important; flex-direction: column !important; min-height: 0 !important; padding: 30px 0 64px; }
+  .home-navbar .navbar-container .header-frame .detail, .home-navbar .navbar-container .logo-frame { width: 100% !important; }
+  .home-navbar .navbar-container .header-frame .detail { padding: 0 !important; }
+  .home-navbar .navbar-container .logo-frame { height: clamp(260px, 70vw, 420px) !important; }
+  .static-frame { width: calc(100% - 32px) !important; margin-top: -18px !important; padding: 14px 0 !important; }
+}
+@media (max-width: 600px) {
+  .home-navbar .navbar-container { width: calc(100% - 24px) !important; margin-top: 12px !important; }
+  .home-navbar .navbar-container .menu { height: auto !important; min-height: 64px !important; flex-wrap: wrap; }
+  .home-navbar .navbar-container .menu .brand-logo { width: 112px !important; }
+  .home-navbar .navbar-container .menu .links { flex-wrap: wrap; justify-content: flex-end !important; margin-right: 0 !important; }
+  .home-navbar .navbar-container .menu .links a { font-size: 12px !important; }
+  .home-navbar .navbar-container .header-frame .detail .head-main-txt { font-size: 40px !important; }
+  .static-frame .info { flex-wrap: wrap !important; gap: 12px; justify-content: center !important; }
+  .static-frame .static-box { width: 42% !important; }
+}

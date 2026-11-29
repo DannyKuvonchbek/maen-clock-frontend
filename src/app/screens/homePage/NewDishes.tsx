@@ -34,9 +34,10 @@ export default function NewDishes() {
                 newDishes.map((product: Product) => {
                   const imagePath = `${serverApi}/${product.productImages[0]}`;
                   const sizeVolume =
-                    product.productCollection === ProductCollection.FASHIONWATCH
-                      ? product.productVolume + "L"
-                      : product.productSize + " size";
+                    product.productCollection ===
+                    ProductCollection.FASHIONWATCH;
+                  // ? product.productVolume + "Size"
+                  // : product.productSize + " size";
 
                   return (
                     <Card
@@ -45,7 +46,7 @@ export default function NewDishes() {
                       className={"card"}
                     >
                       <CardOverflow>
-                        <div className="product-sale">{sizeVolume}</div>
+                        {/* <div className="product-sale">{sizeVolume}</div> */}
                         <AspectRatio ratio="1">
                           <img src={imagePath} alt="" />
                         </AspectRatio>

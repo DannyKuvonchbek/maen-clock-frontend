@@ -9,6 +9,7 @@ import OtherNavbar from "./components/headers/OtherNavbar";
 import Footer from "./components/footer";
 import HelpPage from "./screens/helpPage";
 import "../css/app.css";
+import "../css/stitch-theme.css";
 import "../css/navbar.css";
 import "../css/footer.css";
 import Test from "./screens/Test";
