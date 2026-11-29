@@ -45,7 +45,7 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
-    "start:prod": "npx serve -s build -l 3000",
+    "start:prod": "serve -s build -l tcp://127.0.0.1:${PORT:-1001}",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
