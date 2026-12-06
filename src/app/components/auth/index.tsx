@@ -99,11 +99,11 @@ export default function AuthenticationModal(props: AuthenticationModalProps) {
 
   const handleLoginRequest = async () => {
     try {
-      const isFulfill = memberNick !== "" && memberPassword !== "";
+      const isFulfill = memberNick.trim() !== "" && memberPassword !== "";
       if (!isFulfill) throw new Error(Messages.error3);
 
       const loginInput: LoginInput = {
-        memberNick: memberNick,
+        memberNick: memberNick.trim(),
         memberPassword: memberPassword,
       };
 

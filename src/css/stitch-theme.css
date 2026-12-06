@@ -128,3 +128,68 @@ footer, .footer, [class*="Footer"] { color: #2d323e; }
   .static-frame .info { flex-wrap: wrap !important; gap: 12px; justify-content: center !important; }
   .static-frame .static-box { width: 42% !important; }
 }
+
+/* Cart and active user cards on the light theme. */
+.home-navbar .MuiIconButton-root[aria-label="cart"],
+.other-navbar .MuiIconButton-root[aria-label="cart"] {
+  color: #161c27;
+}
+.home-navbar .MuiIconButton-root[aria-label="cart"] img,
+.other-navbar .MuiIconButton-root[aria-label="cart"] img {
+  filter: brightness(0);
+  width: 26px;
+  height: 26px;
+}
+.homepage .active-users-frame {
+  height: auto;
+  min-height: 550px;
+}
+.homepage .active-users-frame .cards-frame {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+.homepage .active-users-frame .cards-frame .card {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  align-items: stretch;
+  justify-content: flex-start;
+  background: #fff;
+}
+.homepage .active-users-frame .card .MuiCardOverflow-root {
+  width: 100%;
+  margin: 0;
+}
+.homepage .active-users-frame .card img {
+  object-fit: cover;
+}
+.homepage .active-users-frame .cards-frame .member-nickname,
+.homepage .active-users-frame .cards-frame .card:hover .member-nickname {
+  margin: 0;
+  padding: 18px 16px;
+  color: #161c27;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.homepage .active-users-frame .cards-frame .no-data {
+  color: #465d81;
+}
+
+@media (max-width: 900px) {
+  .homepage .active-users-frame .cards-frame {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 480px) {
+  .homepage .active-users-frame .cards-frame {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Keep SweetAlert visible above the Material UI login dialog. */
+.swal2-container { z-index: 2000 !important; }

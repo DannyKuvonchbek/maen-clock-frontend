@@ -9,7 +9,7 @@ export const sweetErrorHandling = async (err: any) => {
     icon: "error",
     text: message,
     showConfirmButton: false,
-    timer: 4000,
+    timer: 3000,
     timerProgressBar: true,
   });
 };
