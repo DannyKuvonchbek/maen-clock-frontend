@@ -115,7 +115,7 @@ export default function AuthenticationModal(props: AuthenticationModalProps) {
       handleLoginClose();
     } catch (err) {
       console.log(err);
-      handleLoginClose();
+      // Keep the login form open so the member can correct credentials after the alert.
       sweetErrorHandling(err).then();
     }
   };

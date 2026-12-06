@@ -27,7 +27,11 @@ export default function ActiveUsers() {
             <CssVarsProvider>
               {topUsers.length !== 0 ? (
                 topUsers.map((member: Member) => {
-                  const imagePath = `${serverApi}/${member.memberImage}`;
+                  const imagePath = member.memberImage
+                    ? /^https?:\/\//i.test(member.memberImage)
+                      ? member.memberImage
+                      : `${serverApi}/${member.memberImage.replace(/^\/+/, "")}`
+                    : "/icons/default-user.svg";
 
                   return (
                     <Card
@@ -37,7 +41,14 @@ export default function ActiveUsers() {
                     >
                       <CardOverflow>
                         <AspectRatio ratio="1">
-                          <img src={imagePath} alt="" />
+                          <img
+                            src={imagePath}
+                            alt={`${member.memberNick} profile`}
+                            onError={(event) => {
+                              event.currentTarget.onerror = null;
+                              event.currentTarget.src = "/icons/default-user.svg";
+                            }}
+                          />
                         </AspectRatio>
                       </CardOverflow>
                       <CardOverflow>
