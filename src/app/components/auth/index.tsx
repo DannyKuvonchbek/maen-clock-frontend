@@ -145,20 +145,20 @@ export default function AuthenticationModal(props: AuthenticationModalProps) {
               <h2>Signup Form</h2>
               <TextField
                 sx={{ marginTop: "7px" }}
-                id="signup-username"
+                id="outlined-basic"
                 label="username"
                 variant="outlined"
                 onChange={handleUsername}
               />
               <TextField
                 sx={{ my: "17px" }}
-                id="signup-phone"
+                id="outlined-basic"
                 label="phone number"
                 variant="outlined"
                 onChange={handlePhone}
               />
               <TextField
-                id="signup-password"
+                id="outlined-basic"
                 label="password"
                 variant="outlined"
                 onChange={handlePassword}
@@ -206,14 +206,14 @@ export default function AuthenticationModal(props: AuthenticationModalProps) {
             >
               <h2>Login Form</h2>
               <TextField
-                id="login-username"
+                id="outlined-basic"
                 label="username"
                 variant="outlined"
                 sx={{ my: "10px" }}
                 onChange={handleUsername}
               />
               <TextField
-                id="login-password"
+                id={"outlined-basic"}
                 label={"password"}
                 variant={"outlined"}
                 type={"password"}
